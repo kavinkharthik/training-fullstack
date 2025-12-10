@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Box Model</title>
+    <style>
+        .box {
+            width: 300px;
+            height: 200px;
+            border: 10px solid black;
+            padding: 20px;
+            margin: 30px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 200px;
+        }
+        .static-box {
+            position: static;
+            border-color: red;
+        }
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 20px;
+            border-color: green;
+        }
+        .absolute-box {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            border-color: blue;
+        }
+        .fixed-box {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            border-color: purple;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box static-box">Static Box</div>
+    <div class="box relative-box">Relative Box</div>
+    <div class="box absolute-box">Absolute Box</div>
+    <div class="box fixed-box">Fixed Box</div>
+</body>
+</html>
